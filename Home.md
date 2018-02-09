@@ -1,15 +1,5 @@
 This is how to set up a copy of this project. 
 
-### Pip Setup
-
-```
-pyenv global 3.6.0
-pyenv virtualenv bear_words_across
-pyenv local bear_words_across
-pip install zappa flask awscli
-pip install flask-blogging
-```
-
 ### AWS Setup
 
 [Set up AWSCLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html)
@@ -44,5 +34,5 @@ zappa deploy dev
 
 ## Development
 
-Check out the [readme](https://github.com/thejohnhoffer/bewo) for build instructions!
+Check out the [readme](https://github.com/thejohnhoffer/bewo#development) for build instructions!
 
