@@ -1,5 +1,9 @@
 This is how to copy this project with your own AWS account. 
 
+### Python Setup
+
+Follow [our guide](python_setup) to make a virtual environment using python3 and pip.
+
 ### AWS Setup
 
 [Set up AWSCLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html)
