@@ -44,7 +44,5 @@ zappa deploy dev
 
 ## Development
 
-```
-zappa update dev
-```
+Check out the [readme](readme.md) for build instructions!
 
