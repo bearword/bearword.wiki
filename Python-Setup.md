@@ -1,5 +1,6 @@
-- Install [pyenv](https://github.com/pyenv/pyenv#basic-github-checkout) to manage python versions.
-- Then install [pyenv-virtualenv](https://github.com/pyenv/pyenv-virtualenv) like this and restart your shell:
+Install [pyenv](https://github.com/pyenv/pyenv#basic-github-checkout) to manage python versions.
+
+Then install [pyenv-virtualenv](https://github.com/pyenv/pyenv-virtualenv) like this and restart your shell:
 ```
 git clone https://github.com/pyenv/pyenv-virtualenv.git $(pyenv root)/plugins/pyenv-virtualenv
 exec "$SHELL"
