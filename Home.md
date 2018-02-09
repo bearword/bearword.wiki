@@ -1,4 +1,4 @@
-This is how to set up a copy of this project. 
+This is how to copy this project with your own AWS account. 
 
 ### AWS Setup
 
