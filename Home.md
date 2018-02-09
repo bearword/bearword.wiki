@@ -19,7 +19,7 @@ Configure local aws with new user Acess Keys:
 aws configure
 ```
 
-### Zappa deploy
+### Zappa Setup
 
 ```
 zappa init
