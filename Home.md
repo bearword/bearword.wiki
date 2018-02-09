@@ -1,4 +1,4 @@
-This is how to copy this project with your own AWS account. 
+This is how to copy this project with your own [AWS](https://portal.aws.amazon.com/billing/signup) account. 
 
 ### Python Setup
 
