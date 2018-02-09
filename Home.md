@@ -2,7 +2,7 @@ This is how to copy this project with your own [AWS](https://portal.aws.amazon.c
 
 ### Python Setup
 
-Follow [our guide](python_setup) to make a virtual environment using python3 and pip.
+Follow [our guide](Python-Setup) to make a virtual environment using python3 and pip.
 
 ### AWS Setup
 
