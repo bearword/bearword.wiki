@@ -44,5 +44,5 @@ zappa deploy dev
 
 ## Development
 
-Check out the [readme](readme.md) for build instructions!
+Check out the [readme](https://github.com/thejohnhoffer/bewo) for build instructions!
 
