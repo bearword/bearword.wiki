@@ -15,3 +15,7 @@ pyenv local $BEWO_ENV
 pip install zappa awscli
 pip install flask flask-blogging
 ```
+
+If you're copying this project to your own AWS account, go back to [the wiki](https://github.com/thejohnhoffer/bewo/wiki)
+
+Otherwise, go back to [the readme](https://github.com/thejohnhoffer/bewo#development)
