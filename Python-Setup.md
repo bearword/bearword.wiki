@@ -6,17 +6,17 @@ git clone https://github.com/pyenv/pyenv-virtualenv.git $(pyenv root)/plugins/py
 exec "$SHELL"
 ```
 
-`$BEWO_ENV` can have any name except `bewo`.
+`$BLOG_ENV` can by anything but the repository name: `bear_words_across` is fine.
 
 ```
 pyenv global 3.6.0
-BEWO_ENV=bear_words_across
-pyenv virtualenv $BEWO_ENV
-pyenv local $BEWO_ENV
+BLOG_ENV=bear_words_across
+pyenv virtualenv $BLOG_ENV
+pyenv local $BLOG_ENV
 pip install zappa awscli
 pip install flask flask-blogging
 ```
 
-If you're copying this project to your own AWS account, go back to [the wiki](https://github.com/thejohnhoffer/bewo/wiki)
+If you're copying this project to your own AWS account, go back to [the wiki](https://github.com/thejohnhoffer/bearword/wiki)
 
-Otherwise, go back to [the readme](https://github.com/thejohnhoffer/bewo#development)
+Otherwise, go back to [the readme](https://github.com/thejohnhoffer/bearword#development)
