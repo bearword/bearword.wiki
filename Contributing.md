@@ -7,3 +7,7 @@ cd bearword
 ```
 
 Then, run `aws configure` with AWS Access Keys that have access to this repository's AWS API Gateway.
+
+## Development
+
+Check out the [readme](https://github.com/thejohnhoffer/bearword#development) for build instructions!
