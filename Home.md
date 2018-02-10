@@ -1,1 +1,1 @@
-Welcome to the bearword wiki!
+[Contribute](Contributing) or [Fork](Forking)!
