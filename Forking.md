@@ -1,5 +1,17 @@
 This is how to copy this project with your own [AWS](https://portal.aws.amazon.com/billing/signup) account. [Fork this repository](https://github.com/thejohnhoffer/bearword/fork). In your forked copy of this repository, click the "⚙ Settings" tab and change the repo name to whatever you like.
 
+### Clone Repo
+
+In a bash shell, run this to get `your_repo_name` from `your_github_account`:
+
+```bash
+WHAT=your_repo_name
+WHERE=your_github_account
+REPO="https://github.com/$WHERE/$WHAT"
+git clone $REPO
+cd $WHAT
+```
+
 ### Python Setup
 
 Follow [our guide](Python-Setup) to make a virtual environment using python3 and pip.
