@@ -13,8 +13,7 @@ pyenv global 3.6.0
 BLOG_ENV=bear_words_across
 pyenv virtualenv $BLOG_ENV
 pyenv local $BLOG_ENV
-pip install zappa awscli
-pip install flask flask-blogging
+pip install -e .
 ```
 
 If you're copying this project to your own AWS account, keep [forking](Forking)
