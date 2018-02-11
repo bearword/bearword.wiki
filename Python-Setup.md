@@ -17,6 +17,6 @@ pip install zappa awscli
 pip install flask flask-blogging
 ```
 
-If you're copying this project to your own AWS account, go back to [the wiki](https://github.com/thejohnhoffer/bearword/wiki)
+If you're copying this project to your own AWS account, keep [forking](Forking)
 
-Otherwise, go back to [the readme](https://github.com/thejohnhoffer/bearword#development)
+Otherwise, just continue to start [contributing](Contributing)
