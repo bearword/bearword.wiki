@@ -1,4 +1,4 @@
-This is how to copy this for your own [AWS](https://portal.aws.amazon.com/billing/signup) account. [Fork this repository](https://github.com/thejohnhoffer/bearword/fork). In your forked copy of this repository, click the "⚙ Settings" tab and change the repository name to whatever you like.
+This is how to copy this for your own [AWS](https://portal.aws.amazon.com/billing/signup) account. [Fork this repository](https://github.com/bearword/bearword/fork). In your forked copy of this repository, click the "⚙ Settings" tab and change the repository name to whatever you like.
 
 ### Clone Repo
 
@@ -50,4 +50,4 @@ zappa deploy dev
 
 ## Development
 
-Check out the [readme](https://github.com/thejohnhoffer/bearword#development) for build instructions!
+Check out the [readme](https://github.com/bearword/bearword#development) for build instructions!
