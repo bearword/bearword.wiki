@@ -8,7 +8,7 @@ In a bash shell, run this to get `your_repo_name` from `your_github_account`:
 WHAT=your_repo_name
 WHERE=your_github_account
 REPO="https://github.com/$WHERE/$WHAT"
-git clone $REPO
+git clone --recursive $REPO
 cd $WHAT
 ```
 
